@@ -1,0 +1,158 @@
+'''
+for i in range (10,0,-1):
+    print(i,end=" ")
+
+n=int(input("enter the number"))
+for i in range(1,11):
+    m=n*i
+    print(m,end=" ")
+  
+
+for i  in range(1,20):
+   if i%2==0:
+    print(i,end=" ")
+
+a=[1,2,3,4,5,6]
+s=0
+for i in a :
+    s=s+i
+print(s)
+        
+      
+a=("apple","orange")
+for i in a :
+    print(i,"delicious")
+
+
+word=("python")
+for char in word :
+    print(char)
+    
+n= int(input("enter the natural number"))
+for i in range(1,1+n):
+   
+    print(i,end=" ")
+  
+n= int(input("enter the natural number"))
+for i in range(2,n*2+1,2):
+   
+    print(i,end=" ")
+
+   
+n= int(input("enter the natural number"))
+for i in range(1,n*2+1,2):
+   
+    print(i,end=" ")
+
+n= int(input("enter the natural number"))
+for i in range(3,n*3+1,3):
+   
+    print(i,end =" ")
+n= int(input("enter the natural number"))
+for i in range(5,n*5+1,5):
+   
+    print(i,end=" ")
+
+print(i,end =" ")
+n= int(input("enter the natural number"))
+for i in range(2,n+1,2):
+   print(i,end=" ")
+
+
+n= int(input("enter the natural number"))
+for i in range(2,n+1):
+    if i%2==0 or i%3==0:
+        print(i,end=" ")
+
+n= int(input("enter the natural number"))
+for i in range(2,n+1):
+    if i%2==0 or i%5==0 or i%7==0:
+        print(i,end=" ")
+        
+  
+n= int(input("enter the natural number"))
+for i in range(2,n+9):
+    if i%5==0 or i%3==0 or i%7==0:
+        print(i,end=" ")
+
+   
+n=123456789
+s=0
+while n>0 :
+    r=n%10
+    s=s+r
+    n=n//10
+print(s)
+
+n=123456789
+c=0
+while n>0 :
+    n=n//10
+    c=c+1
+print(c)    
+
+n= int(input("enter the  number"))
+for i in range(1,n+1):
+    if n%i==0:
+        print(i,end=" ")
+
+
+n= int(input("enter the  number"))
+c=0
+for i in range(1,n+1):
+    if n%i==0:
+        c=c+1
+print(c,end=" ")
+
+
+n=11
+
+if n<=1:
+    print("no")
+else:
+    for i in range(2,int(n**0.5)):
+        if(n%i==0):
+            break
+        print("yes")
+        
+                       
+
+n1=int(input("enter the number:"))
+n2=int(input("enter the number:"))
+n1>n2
+s=n1
+s=n2
+gcd=1
+for i in range (1,s+1):
+    if (n1%i==0)and(n2%i==0):
+        gcd=i
+print("gcd:",gcd)    
+
+n1=int(input("enter the number:"))
+n2=int(input("enter the number:"))
+n1>n2
+s=n1
+s=n2
+
+for i in range (1,s+1):
+    if (n1%i==0)and(n2%i==0):
+        print("common factor:",i)
+
+a=0
+b=1
+n=50
+print(a)
+while b<=n:
+    print(b, end='  ')
+    a,b=b,a+b
+    
+    
+
+n= int(input("enter the number"))
+f=1
+for i in range(1,n+1):
+    f=f*i
+print( "factorial of :",(n),":",f,end=" ")
+ '''           
+ 
+      
