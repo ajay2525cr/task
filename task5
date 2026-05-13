@@ -1,0 +1,90 @@
+#functions
+def demo():
+    a=20
+    b=10
+    print(a+b)
+    print(a-b)
+    print(a*b)
+    print(a/b)
+demo()
+#map function
+def is_oddreven(a):
+    if a%2!=0 :
+        return "odd"
+    else:
+        return "even"
+l=[1,2,3,4,5,6,7,8,9,10]
+z=list(map(is_oddreven,l))
+print(z)
+#LAMBDA FUNCTION
+output= lambda a,b:a+b
+print(output(1,2))
+#recursion
+def hi ():
+    print("hi")
+    hi()
+hi()    
+
+def login ():
+    u=input("username:")
+    p=int(input("password:"))
+    if u=='admin' and p==1234:
+         print('login succesful')
+    else:
+         print("invalit information")
+         login()
+login()         
+
+#with retun with parameter
+def add (a,b):
+    c=a+b
+    return c
+x=add(12,36)
+print (x)
+
+#without retun without parameter
+def add ( ):
+    a=10
+    b=20
+    print(a+b)
+add()
+#without retun with parameter
+def add (a,b):
+    print(a+b)
+add(3,3)
+
+#variable length argument
+def student (**l):
+    for i in l :
+        print (i+":"+l[i])
+student (name1="viyash",name2="vidyut")
+
+def marks (*n):
+    s=0
+    for i in n:
+        s=s+i
+        print (s)
+marks(10,20,40,20,20,30)    
+
+#key word argument
+def add (n,m):
+    print("N:",n)
+    print("M:",m)
+add(m=19,n=223)
+
+def detail (name,course):
+    print("Name:",name)
+    print("Course:",course)
+detail(name="ajay",course="python")
+'''
+#default argument
+def greet (name="user"):
+    print("hello",name,"welcome to the viyash's home")
+
+greet("vidyut")
+# positional argument
+def add (a,b):
+    print (a+b)
+add(5,222)
+
+
